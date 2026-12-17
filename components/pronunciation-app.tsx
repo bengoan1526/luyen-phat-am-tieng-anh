@@ -66,12 +66,15 @@ function fallbackWordHint(word: string) {
 
 function buildGuide(score: Score, sentenceNumber: number, total: number, threshold: number) {
   const errors = score.words.filter((item) => item.status !== 'correct')
-  const words = errors.length ? errors.map((item) => {
+  const wordNotes = errors.map((item) => {
     if (score.source === 'fallback') return `Từ ${item.expected}${item.heard === '—' ? ' bị thiếu' : ` nhận dạng thành ${item.heard}`}. ${fallbackWordHint(item.expected)}`
     const phonemes = (score.phonemes ?? []).filter((sound) => sound.word?.toLowerCase() === item.expected.toLowerCase())
     const detail = phonemes.length ? phonemes.map((sound) => `âm đúng ${sound.expected}, âm người dùng nói thành ${sound.heard}. ${articulationHint(sound.expected, sound.heard)}`).join(' ') : `Từ này được máy chủ nghe thành ${item.heard}. Máy chủ chưa trả về IPA theo từ, nên không thể xác định chính xác âm sai. ${articulationHint('', '')}`
     return `Từ ${item.expected}: ${detail}`
-  }).join(' ') : 'Không có từ sai hoặc thiếu được nhận diện.'
+  })
+  const unmatchedPhonemes = score.source === 'server' ? (score.phonemes ?? []).filter((sound) => sound.status !== 'correct' && !errors.some((item) => item.expected.toLowerCase() === sound.word?.toLowerCase())) : []
+  const phonemeNotes = unmatchedPhonemes.map((sound) => `Âm đúng ${sound.expected}, máy chủ nghe ${sound.heard}. ${articulationHint(sound.expected, sound.heard)}`)
+  const words = [...wordNotes, ...phonemeNotes].join(' ') || 'Không có từ sai hoặc thiếu được nhận diện.'
   const result = score.source === 'fallback' ? 'Đây là chấm dự phòng mức từ, chưa phân tích từng âm; không có âm nghe được từ server.' : 'Các âm đúng và âm nghe được chỉ được đọc từ dữ liệu máy chủ.'
   const seriousErrors = score.words.some((item) => item.status === 'wrong') || (score.source === 'server' && (score.phonemes ?? []).some((item) => item.status === 'wrong'))
   const next = score.score >= threshold && !seriousErrors ? (sentenceNumber < total ? `Bạn đạt ngưỡng ${threshold} điểm và không còn lỗi đỏ nghiêm trọng. Có thể qua câu tiếp theo.` : `Bạn đạt ngưỡng ${threshold} điểm và không còn lỗi đỏ nghiêm trọng. Đây là câu cuối.`) : score.score >= threshold ? 'Điểm đã đạt ngưỡng nhưng vẫn còn lỗi đỏ nghiêm trọng. Hãy sửa âm hoặc từ được đánh dấu đỏ trước, rồi đọc lại cả câu.' : `Dưới ngưỡng ${threshold} điểm. Sau khi nghe mẫu chậm, hãy đọc lại các từ này rồi ghi âm đọc lại cả câu.`

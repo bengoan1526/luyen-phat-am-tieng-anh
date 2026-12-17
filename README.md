@@ -1,6 +1,6 @@
 # Luyện phát âm tiếng Anh
 
-Ứng dụng Next.js bằng tiếng Việt để luyện phát âm theo từng câu. Giao diện gọi một dịch vụ Kokoro + Glosso do bạn tự host qua proxy Next.js. Kokoro đọc mẫu và Glosso chấm phát âm nằm phía máy chủ; khóa API không được gửi tới trình duyệt. Nếu máy chủ chưa cấu hình hoặc không khả dụng, ứng dụng dùng Speech Synthesis và nhận dạng tiếng nói của trình duyệt làm phương án dự phòng.
+Ứng dụng Next.js bằng tiếng Việt để luyện phát âm theo từng câu. Giao diện gọi các dịch vụ Kokoro (mẫu tiếng Anh), VieNeu-TTS tự host (hướng dẫn tiếng Việt) và máy chủ chấm phát âm qua proxy Next.js. Khóa API không được gửi tới trình duyệt. Nếu máy chủ chưa cấu hình hoặc không khả dụng, ứng dụng dùng Speech Synthesis và nhận dạng tiếng nói của trình duyệt làm phương án dự phòng.
 
 ## Chạy local
 
@@ -58,7 +58,7 @@ Server trả JSON dạng:
     { "word": "morning", "expected": "morning", "heard": "mornin", "status": "near" }
   ],
   "phonemes": [
-    { "expected": "/ŋ/", "heard": "/n/", "status": "near" }
+    { "word": "morning", "expected": "/ŋ/", "heard": "/n/", "status": "near" }
   ]
 }
 ```
