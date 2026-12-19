@@ -170,9 +170,7 @@ export default function PronunciationApp() {
   }
 
   useEffect(() => {
-    const next = sentences[current + 1]?.text
     if (selectedSentence?.text) void fetchTts(selectedSentence.text).catch(() => {})
-    if (next) void fetchTts(next).catch(() => {})
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [current, sentences.length, voice])
 
@@ -207,7 +205,8 @@ export default function PronunciationApp() {
     }
   }
 
-  async function speakGuide(text: string, sampleText = selectedSentence?.text) {
+  async function speakGuide(fullText: string, sampleText = selectedSentence?.text) {
+    const text = fullText.slice(0, 220)
     if (!text) return
     const playSlowSample = () => { if (sampleText) void playExample(true, sampleText) }
     try {
