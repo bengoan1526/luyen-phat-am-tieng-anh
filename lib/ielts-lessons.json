@@ -3,349 +3,793 @@
     {
       "id": "ielts-week-01",
       "week": 1,
-      "title": "Giới thiệu bản thân và quê quán",
-      "topic": "Hometown and daily life",
+      "stage": "Giai đoạn 1: Band 3.0 → 3.5 — Nền tảng",
+      "title": "Giới thiệu bản thân",
+      "topic": "Relationships",
+      "listeningFocus": "Part 1: đánh vần tên, số điện thoại",
+      "speakingFocus": "Part 1: trả lời 2 câu ngắn",
+      "grammar": "be / have got",
+      "pronunciation": "âm cuối /t/ /d/ /s/",
       "dialogue": [
-        "Hello, my name is Lan, and I come from a small town in the south of Vietnam.",
-        "I work as a biology teacher at a local high school.",
-        "My town is quiet, but it has become busier in recent years.",
-        "I usually get up at half past five and prepare lessons before school.",
-        "In the evening, I often walk along the river with my family.",
-        "What I like most about my hometown is the friendly atmosphere.",
-        "However, public transport is limited, so most people travel by motorbike.",
-        "I hope the town will have a better library for young people."
+        "Hello, my name is Dang, and I come from An Giang.",
+        "I live with my family in a small town.",
+        "I work as a teacher at a high school.",
+        "My phone number ends with seven nine four two.",
+        "I get up at five thirty every morning.",
+        "I like my job because I meet many students.",
+        "In the evening, I study English for thirty minutes.",
+        "I want to speak English more clearly."
       ],
       "speakingQuestions": [
-        "Part 1: Where do you come from?",
-        "Part 1: What do you do for a living?",
-        "Part 2: Describe a place in your hometown that you enjoy visiting.",
-        "Part 3: How have small towns changed in your country?"
+        "Part 1: What is your full name?",
+        "Part 1: Where do you live?",
+        "Part 1: What do you do?"
       ],
       "vocabulary": [
         "come from",
-        "local high school",
-        "friendly atmosphere",
-        "public transport",
-        "in recent years"
+        "full name",
+        "phone number",
+        "live with",
+        "work as"
       ]
     },
     {
       "id": "ielts-week-02",
       "week": 2,
-      "title": "Gia đình và bạn bè",
-      "topic": "Family and friends",
+      "stage": "Giai đoạn 1: Band 3.0 → 3.5 — Nền tảng",
+      "title": "Quê quán và nơi ở",
+      "topic": "Places and buildings",
+      "listeningFocus": "Part 1: số nhà, địa chỉ, giá thuê",
+      "speakingFocus": "Part 1: mô tả nơi ở",
+      "grammar": "there is / there are",
+      "pronunciation": "trọng âm từ hai âm tiết",
       "dialogue": [
-        "I live with my parents and my younger sister in a modest house.",
-        "My father used to work as a farmer, but he is retired now.",
-        "My mother is an excellent cook and she enjoys growing vegetables.",
-        "Although we are busy, we try to have dinner together every day.",
-        "My best friend lives in another city, so we mainly talk online.",
-        "We first met at university and have kept in touch since then.",
-        "Whenever I have a problem, she gives me practical advice.",
-        "I think strong family relationships make people feel secure."
+        "My town is small and quiet.",
+        "There is a river near my house.",
+        "There are two markets and one hospital.",
+        "The bus stop is five minutes from my home.",
+        "Most people travel by motorbike.",
+        "The streets are busy in the morning.",
+        "I like the fresh air and friendly people.",
+        "I hope my town will have a bigger library."
       ],
       "speakingQuestions": [
-        "Part 1: Do you spend much time with your family?",
-        "Part 1: How often do you meet your friends?",
-        "Part 2: Describe a person who has influenced you.",
-        "Part 3: Is family life changing in modern society?"
+        "Part 1: Do you live in a house or a flat?",
+        "Part 1: What do you like about your hometown?",
+        "Part 2: Describe your home."
       ],
       "vocabulary": [
-        "keep in touch",
-        "practical advice",
-        "strong relationships",
-        "feel secure",
-        "have dinner together"
+        "quiet town",
+        "near the river",
+        "bus stop",
+        "rent a room",
+        "friendly people"
       ]
     },
     {
       "id": "ielts-week-03",
       "week": 3,
-      "title": "Học tập và công việc",
-      "topic": "Study and work",
+      "stage": "Giai đoạn 1: Band 3.0 → 3.5 — Nền tảng",
+      "title": "Học tập và thời khóa biểu",
+      "topic": "Education and employment",
+      "listeningFocus": "Part 1: ngày, giờ, lịch học",
+      "speakingFocus": "Part 1: thói quen học",
+      "grammar": "present simple",
+      "pronunciation": "âm cuối -s",
       "dialogue": [
-        "I am taking an English course because I want to improve my speaking skills.",
-        "The class meets twice a week, on Tuesday and Thursday evenings.",
-        "Our teacher gives us short listening tasks before every lesson.",
-        "At first, I found fast speech difficult to follow.",
-        "Now I take notes while listening and check the answers afterwards.",
-        "I also record my voice so that I can notice pronunciation mistakes.",
-        "My long-term goal is to use English confidently at work.",
-        "If I practise a little every day, I will make steady progress."
+        "My English class is on Tuesday and Thursday.",
+        "It starts at seven in the evening.",
+        "It finishes at eight thirty.",
+        "I do my homework after dinner.",
+        "My teacher speaks slowly and clearly.",
+        "I listen to short dialogues every day.",
+        "I write new words in a small notebook.",
+        "I feel happy when I understand a sentence."
       ],
       "speakingQuestions": [
-        "Part 1: Are you working or studying at the moment?",
-        "Part 1: What skills do you want to improve?",
-        "Part 2: Describe a course you would like to take.",
-        "Part 3: How important is lifelong learning?"
+        "Part 1: When do you study English?",
+        "Part 1: Is English difficult for you?",
+        "Part 2: Describe a class you enjoy."
       ],
       "vocabulary": [
-        "improve my skills",
-        "take notes",
-        "steady progress",
-        "long-term goal",
-        "make progress"
+        "timetable",
+        "twice a week",
+        "start at",
+        "finish at",
+        "homework"
       ]
     },
     {
       "id": "ielts-week-04",
       "week": 4,
-      "title": "Nhà ở và thành phố",
-      "topic": "Home and city life",
+      "stage": "Giai đoạn 1: Band 3.0 → 3.5 — Nền tảng",
+      "title": "Ăn uống hằng ngày",
+      "topic": "Food and drink",
+      "listeningFocus": "Part 1: giá tiền, số lượng, thực đơn",
+      "speakingFocus": "Part 1: món ăn yêu thích",
+      "grammar": "countable / uncountable, some / any",
+      "pronunciation": "âm /θ/ trong think, three",
       "dialogue": [
-        "I am looking for a small flat near the university.",
-        "The rent should be reasonable because I have a limited budget.",
-        "I would prefer a quiet area with good public transport.",
-        "There is a two-bedroom flat available on the third floor.",
-        "It has a bright kitchen and a small balcony facing the park.",
-        "The building is about ten minutes from the nearest bus stop.",
-        "Utilities are not included, but the heating system is quite efficient.",
-        "Could I visit the flat this Saturday morning?"
+        "I usually eat rice and vegetables for lunch.",
+        "My mother cooks fish soup very well.",
+        "I drink a lot of water every day.",
+        "I do not drink much coffee.",
+        "Fruit is cheap at the local market.",
+        "Three bananas cost about twenty thousand dong.",
+        "I like sweet food, but I eat it rarely.",
+        "Healthy food gives me energy for work."
       ],
       "speakingQuestions": [
-        "Part 1: What kind of home do you live in?",
-        "Part 1: Which room do you spend most time in?",
-        "Part 2: Describe your ideal home.",
-        "Part 3: What problems do large cities face?"
+        "Part 1: What food do you like?",
+        "Part 1: Do you cook at home?",
+        "Part 2: Describe a meal you enjoy."
       ],
       "vocabulary": [
-        "reasonable rent",
-        "limited budget",
-        "public transport",
-        "utilities included",
-        "facing the park"
+        "healthy food",
+        "a bowl of",
+        "fresh vegetables",
+        "drink water",
+        "cook dinner"
       ]
     },
     {
       "id": "ielts-week-05",
       "week": 5,
-      "title": "Du lịch và giao thông",
-      "topic": "Travel and transport",
+      "stage": "Giai đoạn 1: Band 3.0 → 3.5 — Nền tảng",
+      "title": "Mua sắm cơ bản",
+      "topic": "Consumerism",
+      "listeningFocus": "Part 1: form completion, size, màu, giá",
+      "speakingFocus": "Part 1: mua sắm",
+      "grammar": "comparatives: cheaper, bigger",
+      "pronunciation": "nối âm: an apple, pick it up",
       "dialogue": [
-        "I would like to book a train ticket to the coast for next Friday.",
-        "The morning train leaves at seven fifteen and arrives before noon.",
-        "A return ticket is cheaper than two single tickets.",
-        "Please choose a window seat if one is available.",
-        "The journey takes about four hours, including one short stop.",
-        "I prefer travelling by train because it is comfortable and safe.",
-        "Last year, I visited a fishing village and tried fresh seafood.",
-        "That trip gave me a chance to relax and take many photographs."
+        "I need a new shirt for work.",
+        "This blue shirt is cheaper than the white one.",
+        "It costs two hundred and fifty thousand dong.",
+        "The size is medium, so it fits me well.",
+        "I usually pay by card at big shops.",
+        "At the market, I pay in cash.",
+        "I do not buy things I do not need.",
+        "Saving money is important for my family."
       ],
       "speakingQuestions": [
-        "Part 1: How do you usually travel around your city?",
-        "Part 1: Do you prefer travelling alone or with others?",
-        "Part 2: Describe a journey you enjoyed.",
-        "Part 3: How will transport change in the future?"
+        "Part 1: Do you like shopping?",
+        "Part 1: Where do you buy clothes?",
+        "Part 2: Describe something you bought recently."
       ],
       "vocabulary": [
-        "return ticket",
-        "window seat",
-        "travelling by train",
-        "take photographs",
-        "a chance to relax"
+        "go shopping",
+        "try on",
+        "too expensive",
+        "on sale",
+        "pay by card"
       ]
     },
     {
       "id": "ielts-week-06",
       "week": 6,
-      "title": "Sức khỏe và thể thao",
-      "topic": "Health and sport",
+      "stage": "Giai đoạn 1: Band 3.0 → 3.5 — Nền tảng",
+      "title": "Sở thích và thời gian rảnh",
+      "topic": "Leisure",
+      "listeningFocus": "Part 1: ngày tháng, vé, giờ chiếu phim",
+      "speakingFocus": "Part 1: sở thích",
+      "grammar": "can / like + V-ing",
+      "pronunciation": "âm cuối -ed",
       "dialogue": [
-        "Regular exercise is important for both physical and mental health.",
-        "I try to walk for thirty minutes after dinner every day.",
-        "On weekends, I sometimes play badminton with my colleagues.",
-        "Before exercising, we should warm up to avoid injuries.",
-        "Drinking enough water is also essential, especially in hot weather.",
-        "Many people sit at a desk for too long during the working day.",
-        "Taking short breaks can reduce stress and improve concentration.",
-        "A balanced diet and enough sleep are just as important as exercise."
+        "In my free time, I like walking near the river.",
+        "I sometimes watch films with my family.",
+        "Last Sunday, we watched a funny film at home.",
+        "I can swim, but I cannot play the guitar.",
+        "My students love playing football after school.",
+        "I read short English stories at the weekend.",
+        "Music helps me relax after a busy day.",
+        "I want to learn photography in the future."
       ],
       "speakingQuestions": [
-        "Part 1: Do you enjoy sport?",
-        "Part 1: How do you keep healthy?",
-        "Part 2: Describe a healthy habit you have.",
-        "Part 3: Should governments encourage people to exercise?"
+        "Part 1: What do you do in your free time?",
+        "Part 1: Do you like music?",
+        "Part 2: Describe a hobby you enjoy."
       ],
       "vocabulary": [
-        "regular exercise",
-        "mental health",
-        "warm up",
-        "balanced diet",
-        "improve concentration"
+        "free time",
+        "watch films",
+        "go fishing",
+        "play football",
+        "at the weekend"
       ]
     },
     {
       "id": "ielts-week-07",
       "week": 7,
-      "title": "Công nghệ",
-      "topic": "Technology",
+      "stage": "Giai đoạn 1: Band 3.0 → 3.5 — Nền tảng",
+      "title": "Sức khỏe và lịch hẹn",
+      "topic": "Health",
+      "listeningFocus": "Part 1: số điện thoại, ngày hẹn bác sĩ",
+      "speakingFocus": "Part 1: thói quen khỏe",
+      "grammar": "should / should not",
+      "pronunciation": "nguyên âm dài và ngắn: sheep/ship",
       "dialogue": [
-        "Technology has changed the way we learn and communicate.",
-        "With a smartphone, students can listen to English anywhere.",
-        "Online lessons are convenient, but they require self-discipline.",
-        "Some people spend too much time on social media.",
-        "As a result, they may sleep badly and lose concentration.",
-        "Artificial intelligence can give quick feedback on pronunciation.",
-        "However, learners should not depend on it completely.",
-        "Used wisely, technology can make education more accessible."
+        "I feel tired when I sleep late.",
+        "I should go to bed before ten thirty.",
+        "I do exercise for twenty minutes every morning.",
+        "Walking is easy and good for my heart.",
+        "I have an appointment with the doctor on Friday.",
+        "The clinic opens at seven thirty in the morning.",
+        "I eat less sugar than before.",
+        "Good health helps me teach better."
       ],
       "speakingQuestions": [
-        "Part 1: How often do you use the internet?",
-        "Part 1: What device do you use most?",
-        "Part 2: Describe a useful piece of technology.",
-        "Part 3: Will teachers be replaced by technology?"
+        "Part 1: Do you do exercise?",
+        "Part 1: When do you go to bed?",
+        "Part 2: Describe a healthy habit."
       ],
       "vocabulary": [
-        "social media",
-        "self-discipline",
-        "quick feedback",
-        "depend on",
-        "more accessible"
+        "see a doctor",
+        "make an appointment",
+        "feel tired",
+        "do exercise",
+        "sleep early"
       ]
     },
     {
       "id": "ielts-week-08",
       "week": 8,
-      "title": "Môi trường",
-      "topic": "Environment",
+      "stage": "Giai đoạn 1: Band 3.0 → 3.5 — Nền tảng",
+      "title": "Ôn tập giai đoạn 1",
+      "topic": "Review: Part 1 foundations",
+      "listeningFocus": "Mock Listening Part 1: form completion",
+      "speakingFocus": "Mock Speaking Part 1",
+      "grammar": "ôn present simple, be, there is",
+      "pronunciation": "âm cuối và trọng âm câu",
       "dialogue": [
-        "Protecting the environment is a responsibility we all share.",
-        "Plastic waste is a serious problem in many rivers and oceans.",
-        "People should separate rubbish and recycle whenever possible.",
-        "Planting trees can provide shade and improve air quality.",
-        "In my area, farmers are affected by longer dry seasons.",
-        "Using less water and electricity saves money as well.",
-        "Schools can teach children to respect nature from an early age.",
-        "Small daily actions can lead to significant change over time."
+        "Let me introduce myself again clearly.",
+        "I am a teacher, and I live in a quiet town.",
+        "I study English every evening after dinner.",
+        "My family is small, but we are very close.",
+        "I like healthy food and walking by the river.",
+        "At the weekend, I read and watch films.",
+        "I am learning English step by step.",
+        "My goal is to reach band five one day."
       ],
       "speakingQuestions": [
-        "Part 1: Do you recycle anything at home?",
-        "Part 1: Is there much green space near your home?",
-        "Part 2: Describe an environmental problem in your area.",
-        "Part 3: Who should be responsible for protecting the environment?"
+        "Part 1: Tell me about your daily routine.",
+        "Part 1: What do you like doing at the weekend?",
+        "Part 2: Describe your hometown."
       ],
       "vocabulary": [
-        "plastic waste",
-        "air quality",
-        "dry season",
-        "respect nature",
-        "significant change"
+        "every day",
+        "usually",
+        "sometimes",
+        "never",
+        "because"
       ]
     },
     {
       "id": "ielts-week-09",
       "week": 9,
-      "title": "Ẩm thực và mua sắm",
-      "topic": "Food and shopping",
+      "stage": "Giai đoạn 2: Band 3.5 → 4.0 — Mở rộng",
+      "title": "Gia đình và bạn bè sâu hơn",
+      "topic": "Relationships",
+      "listeningFocus": "Part 1-2: note completion về quan hệ",
+      "speakingFocus": "Part 1 mở rộng + lý do",
+      "grammar": "past simple",
+      "pronunciation": "ngữ điệu câu hỏi",
       "dialogue": [
-        "Vietnamese food is famous for its fresh ingredients and balanced flavours.",
-        "My favourite dish is a bowl of hot noodle soup with herbs.",
-        "I usually buy vegetables at the local market early in the morning.",
-        "The prices there are lower than in large supermarkets.",
-        "When I cook at home, I can control the amount of salt and oil.",
-        "Eating out is convenient, but it can become expensive.",
-        "I prefer small family restaurants because the service is friendly.",
-        "Sharing a meal is a good way to strengthen relationships."
+        "I grew up in a village with my parents.",
+        "My father worked hard in the fields every day.",
+        "My mother taught me to be patient and kind.",
+        "I met my best friend at secondary school.",
+        "We used to cycle to school together.",
+        "Now she lives in another city for work.",
+        "We keep in touch by phone every week.",
+        "Good friends always listen and give honest advice."
       ],
       "speakingQuestions": [
-        "Part 1: What food do you like most?",
-        "Part 1: Do you prefer markets or supermarkets?",
-        "Part 2: Describe a meal you enjoyed with others.",
-        "Part 3: How are eating habits changing?"
+        "Part 1: Who are you close to in your family?",
+        "Part 2: Describe a good friend.",
+        "Part 3: Are friendships different today?"
       ],
       "vocabulary": [
-        "fresh ingredients",
-        "balanced flavours",
-        "local market",
-        "eat out",
-        "strengthen relationships"
+        "keep in touch",
+        "get on well with",
+        "childhood friend",
+        "spend time together",
+        "give advice"
       ]
     },
     {
       "id": "ielts-week-10",
       "week": 10,
-      "title": "Giải trí và truyền thông",
-      "topic": "Entertainment and media",
+      "stage": "Giai đoạn 2: Band 3.5 → 4.0 — Mở rộng",
+      "title": "Du lịch và chỉ đường",
+      "topic": "Places and buildings",
+      "listeningFocus": "Part 2: map labelling, directions",
+      "speakingFocus": "Part 2: mô tả chuyến đi",
+      "grammar": "prepositions of place/movement",
+      "pronunciation": "âm /r/ và /l/",
       "dialogue": [
-        "In my free time, I enjoy listening to music and watching documentaries.",
-        "Documentaries help me learn about nature and different cultures.",
-        "I rarely go to the cinema because tickets have become expensive.",
-        "Instead, I watch films at home with my family on Sundays.",
-        "Reading is another hobby that improves my vocabulary.",
-        "A good story can change the way we see the world.",
-        "Young people today get most of their news from online videos.",
-        "Nevertheless, they should check whether the information is reliable."
+        "Last summer, I travelled to Da Lat with my family.",
+        "We booked bus tickets two days before the trip.",
+        "The hotel was opposite a small lake.",
+        "To reach the market, turn left at the bank.",
+        "Then go straight for about five minutes.",
+        "The weather was cool, so we walked a lot.",
+        "I took many photos of flowers and hills.",
+        "It was a short trip, but we felt relaxed."
       ],
       "speakingQuestions": [
-        "Part 1: What do you do in your free time?",
-        "Part 1: Do you prefer films or books?",
-        "Part 2: Describe a film or book you enjoyed.",
-        "Part 3: How has entertainment changed over time?"
+        "Part 1: Do you like travelling?",
+        "Part 2: Describe a trip you enjoyed.",
+        "Part 3: Why do people travel more now?"
       ],
       "vocabulary": [
-        "free time",
-        "different cultures",
-        "reliable information",
-        "improve vocabulary",
-        "online videos"
+        "turn left",
+        "go straight",
+        "opposite the bank",
+        "book a ticket",
+        "places to visit"
       ]
     },
     {
       "id": "ielts-week-11",
       "week": 11,
-      "title": "Giáo dục",
-      "topic": "Education",
+      "stage": "Giai đoạn 2: Band 3.5 → 4.0 — Mở rộng",
+      "title": "Kỹ năng học tập",
+      "topic": "Education and employment",
+      "listeningFocus": "Part 2: monologue về thư viện/khóa học",
+      "speakingFocus": "Part 2: nói 1 phút có cấu trúc",
+      "grammar": "present perfect: have learned",
+      "pronunciation": "trọng âm từ dài: education, library",
       "dialogue": [
-        "Education plays a key role in reducing poverty.",
-        "A good teacher should explain clearly and encourage questions.",
-        "Students learn better when lessons are connected to real life.",
-        "Exams are useful, but they should not be the only measure of ability.",
-        "Practical skills are becoming more important in the job market.",
-        "Universities need to update their courses regularly.",
-        "Parents also influence children's attitudes towards learning.",
-        "Investing in education benefits the whole society in the long run."
+        "I have studied English for about one year.",
+        "At first, listening was very difficult for me.",
+        "Now I can understand short conversations better.",
+        "I take notes while I listen to a dialogue.",
+        "I look up new words after each lesson.",
+        "My study plan is simple but regular.",
+        "I practise speaking for fifteen minutes a day.",
+        "Small progress every week keeps me motivated."
       ],
       "speakingQuestions": [
-        "Part 1: What subject did you enjoy at school?",
-        "Part 1: Do you prefer studying alone or in a group?",
-        "Part 2: Describe a teacher who helped you.",
-        "Part 3: How should education prepare students for work?"
+        "Part 1: How do you learn new words?",
+        "Part 2: Describe a skill you are learning.",
+        "Part 3: Is online learning effective?"
       ],
       "vocabulary": [
-        "key role",
-        "measure of ability",
-        "practical skills",
-        "job market",
-        "in the long run"
+        "take notes",
+        "look up words",
+        "make progress",
+        "study plan",
+        "online course"
       ]
     },
     {
       "id": "ielts-week-12",
       "week": 12,
-      "title": "Ôn tập và thi thử",
-      "topic": "Review and mock test",
+      "stage": "Giai đoạn 2: Band 3.5 → 4.0 — Mở rộng",
+      "title": "Công việc và kế hoạch",
+      "topic": "Education and employment",
+      "listeningFocus": "Part 1-2: table completion về việc làm",
+      "speakingFocus": "Part 1-2: công việc tương lai",
+      "grammar": "will / going to",
+      "pronunciation": "âm /w/ và /v/",
       "dialogue": [
-        "This week, I will take a full listening test under exam conditions.",
-        "I must listen carefully because each recording is played only once.",
-        "Before the audio starts, I will read the questions and predict answers.",
-        "During the test, I will watch for numbers, dates and spelling.",
-        "For speaking, I will answer naturally instead of memorising scripts.",
-        "In Part Two, I will organise my ideas and speak for two minutes.",
-        "In Part Three, I will give reasons and examples for my opinions.",
-        "Afterwards, I will review my mistakes and set goals for the next stage."
+        "I have worked as a teacher for many years.",
+        "My job is busy, but it is meaningful.",
+        "I prepare lessons and mark students' work daily.",
+        "Next year, I am going to learn more technology.",
+        "I will use English to read science articles.",
+        "Good teamwork is important at my school.",
+        "Young teachers often help me with computers.",
+        "I hope to become a better teacher every year."
       ],
       "speakingQuestions": [
-        "Part 1: What are your plans for the future?",
-        "Part 2: Describe a goal you want to achieve.",
-        "Part 3: How can people stay motivated when learning a language?",
-        "Part 3: Is it better to learn alone or with a teacher?"
+        "Part 1: What is your job?",
+        "Part 2: Describe a job you would like to do.",
+        "Part 3: How is work changing?"
       ],
       "vocabulary": [
-        "exam conditions",
-        "predict answers",
-        "memorising scripts",
-        "organise my ideas",
-        "set goals"
+        "full-time job",
+        "work experience",
+        "apply for",
+        "in the future",
+        "teamwork"
+      ]
+    },
+    {
+      "id": "ielts-week-13",
+      "week": 13,
+      "stage": "Giai đoạn 2: Band 3.5 → 4.0 — Mở rộng",
+      "title": "Ăn ngoài và nhà hàng",
+      "topic": "Food and drink",
+      "listeningFocus": "Part 1: multiple choice, bẫy đáp án",
+      "speakingFocus": "Part 1-2: nhà hàng",
+      "grammar": "quantifiers: much, many, a few",
+      "pronunciation": "nối âm và giảm âm: a lot of",
+      "dialogue": [
+        "We booked a table at a small restaurant last night.",
+        "The waiter brought the menu and some water.",
+        "I ordered grilled fish with rice and salad.",
+        "The ingredients were fresh and the price was reasonable.",
+        "My friend chose a bowl of beef noodles.",
+        "We did not order dessert because we were full.",
+        "The service was friendly and quite fast.",
+        "I would like to return there with my family."
+      ],
+      "speakingQuestions": [
+        "Part 1: Do you often eat out?",
+        "Part 2: Describe a restaurant you like.",
+        "Part 3: Is fast food a problem?"
+      ],
+      "vocabulary": [
+        "book a table",
+        "main course",
+        "fresh ingredients",
+        "reasonable price",
+        "special dish"
+      ]
+    },
+    {
+      "id": "ielts-week-14",
+      "week": 14,
+      "stage": "Giai đoạn 2: Band 3.5 → 4.0 — Mở rộng",
+      "title": "Tiền bạc và tiêu dùng",
+      "topic": "Consumerism",
+      "listeningFocus": "Part 2: matching thông tin dịch vụ",
+      "speakingFocus": "Part 3 đơn giản: ý kiến + lý do",
+      "grammar": "first conditional",
+      "pronunciation": "trọng âm câu: nhấn từ quan trọng",
+      "dialogue": [
+        "If I save a little money each month, I can buy a laptop.",
+        "Online shopping is convenient, but delivery can be slow.",
+        "Advertisements often make products look perfect.",
+        "I compare prices before I decide to buy.",
+        "A discount is useful only when I need the item.",
+        "My students spend a lot on phones and games.",
+        "Parents should teach children how to manage money.",
+        "Careful spending helps families avoid stress."
+      ],
+      "speakingQuestions": [
+        "Part 1: Do you save money?",
+        "Part 2: Describe something expensive you want.",
+        "Part 3: Does advertising influence people?"
+      ],
+      "vocabulary": [
+        "save money",
+        "spend on",
+        "discount",
+        "advertisement",
+        "online shopping"
+      ]
+    },
+    {
+      "id": "ielts-week-15",
+      "week": 15,
+      "stage": "Giai đoạn 2: Band 3.5 → 4.0 — Mở rộng",
+      "title": "Người nổi tiếng và truyền thông",
+      "topic": "Fame and media",
+      "listeningFocus": "Part 2: giới thiệu chương trình/sự kiện",
+      "speakingFocus": "Part 2: người nổi tiếng",
+      "grammar": "passive voice cơ bản",
+      "pronunciation": "âm /ʃ/ và /tʃ/",
+      "dialogue": [
+        "Many young people follow famous singers online.",
+        "Social media makes news spread very quickly.",
+        "A good programme can teach us new things.",
+        "However, not all information online is true.",
+        "Famous people often have little private life.",
+        "I prefer watching science videos on my phone.",
+        "My students spend too much time on short videos.",
+        "We should check facts before we share them."
+      ],
+      "speakingQuestions": [
+        "Part 1: Do you use social media?",
+        "Part 2: Describe a famous person you know about.",
+        "Part 3: Is fame a good thing?"
+      ],
+      "vocabulary": [
+        "social media",
+        "famous singer",
+        "news programme",
+        "follow online",
+        "private life"
+      ]
+    },
+    {
+      "id": "ielts-week-16",
+      "week": 16,
+      "stage": "Giai đoạn 2: Band 3.5 → 4.0 — Mở rộng",
+      "title": "Môi trường quanh ta",
+      "topic": "Environment",
+      "listeningFocus": "Part 2: sentence completion",
+      "speakingFocus": "Part 3 đơn giản: vấn đề + giải pháp",
+      "grammar": "because / so / although",
+      "pronunciation": "ngữ điệu liệt kê",
+      "dialogue": [
+        "Plastic waste is a serious problem in my town.",
+        "Although bins are available, some people drop litter.",
+        "Recycling plastic can reduce pollution in rivers.",
+        "Planting trees makes streets cooler and cleaner.",
+        "At school, students learn to save water and electricity.",
+        "Small actions at home also help the environment.",
+        "The local government should collect rubbish more often.",
+        "If everyone helps, our town will become greener."
+      ],
+      "speakingQuestions": [
+        "Part 1: Is your hometown clean?",
+        "Part 2: Describe a place in nature you like.",
+        "Part 3: How can people protect the environment?"
+      ],
+      "vocabulary": [
+        "recycle plastic",
+        "plant trees",
+        "air pollution",
+        "save water",
+        "protect nature"
+      ]
+    },
+    {
+      "id": "ielts-week-17",
+      "week": 17,
+      "stage": "Giai đoạn 3: Band 4.0 → 5.0 — Tiến tới đề thật",
+      "title": "Lối sống khỏe",
+      "topic": "Health",
+      "listeningFocus": "Part 2-3: ý kiến về sức khỏe",
+      "speakingFocus": "Part 3: thảo luận có ví dụ",
+      "grammar": "modal verbs: must, might, ought to",
+      "pronunciation": "âm /ð/ trong the, other",
+      "dialogue": [
+        "A balanced diet is essential for good health.",
+        "People ought to exercise regularly, even if they are busy.",
+        "Too much stress might cause sleep problems.",
+        "Doctors say adults need enough sleep every night.",
+        "Giving up smoking is difficult but very important.",
+        "Schools should teach children healthy habits early.",
+        "In my opinion, prevention is better than treatment.",
+        "A healthy lifestyle does not need to be expensive."
+      ],
+      "speakingQuestions": [
+        "Part 1: How do you stay healthy?",
+        "Part 2: Describe a change you made to be healthier.",
+        "Part 3: Who is responsible for public health?"
+      ],
+      "vocabulary": [
+        "balanced diet",
+        "regular exercise",
+        "stress",
+        "enough sleep",
+        "give up smoking"
+      ]
+    },
+    {
+      "id": "ielts-week-18",
+      "week": 18,
+      "stage": "Giai đoạn 3: Band 4.0 → 5.0 — Tiến tới đề thật",
+      "title": "Công nghệ trong đời sống",
+      "topic": "Technology",
+      "listeningFocus": "Part 3: thảo luận sinh viên về dự án",
+      "speakingFocus": "Part 3: công nghệ, lợi và hại",
+      "grammar": "relative clauses: who, which, that",
+      "pronunciation": "trọng âm: technology, computer",
+      "dialogue": [
+        "Smartphones have changed the way we communicate.",
+        "Students who use phones wisely can learn faster.",
+        "Online lessons save time because there is no travel.",
+        "However, too much screen time harms our eyes.",
+        "Artificial intelligence can help teachers prepare materials.",
+        "The apps that I use record my voice for practice.",
+        "Technology should support learning, not replace teachers.",
+        "We need clear rules for phones in the classroom."
+      ],
+      "speakingQuestions": [
+        "Part 1: How often do you use your phone?",
+        "Part 2: Describe a piece of technology you use.",
+        "Part 3: Will AI change education?"
+      ],
+      "vocabulary": [
+        "smartphone",
+        "online learning",
+        "artificial intelligence",
+        "save time",
+        "screen time"
+      ]
+    },
+    {
+      "id": "ielts-week-19",
+      "week": 19,
+      "stage": "Giai đoạn 3: Band 4.0 → 5.0 — Tiến tới đề thật",
+      "title": "Môi trường và khí hậu",
+      "topic": "Environment",
+      "listeningFocus": "Part 4 nhập môn: bài giảng ngắn",
+      "speakingFocus": "Part 3: nguyên nhân - kết quả",
+      "grammar": "cause and effect linking",
+      "pronunciation": "âm cuối cụm từ, pauses",
+      "dialogue": [
+        "Climate change is affecting farmers in the Mekong Delta.",
+        "Floods and droughts have become harder to predict.",
+        "As a result, rice production sometimes falls.",
+        "Renewable energy, such as solar power, is growing fast.",
+        "Governments need to reduce emissions from factories.",
+        "Individuals can also waste less food and energy.",
+        "Education plays a key role in changing behaviour.",
+        "Protecting the environment is a shared responsibility."
+      ],
+      "speakingQuestions": [
+        "Part 1: What is the weather like in your area?",
+        "Part 2: Describe an environmental problem.",
+        "Part 3: Can individuals solve climate change?"
+      ],
+      "vocabulary": [
+        "climate change",
+        "floods",
+        "drought",
+        "renewable energy",
+        "reduce emissions"
+      ]
+    },
+    {
+      "id": "ielts-week-20",
+      "week": 20,
+      "stage": "Giai đoạn 3: Band 4.0 → 5.0 — Tiến tới đề thật",
+      "title": "Giáo dục và tương lai",
+      "topic": "Education and employment",
+      "listeningFocus": "Part 3: thảo luận học thuật",
+      "speakingFocus": "Part 2: nói 2 phút đầy đủ",
+      "grammar": "present perfect vs past simple",
+      "pronunciation": "ngữ điệu nhấn mạnh ý chính",
+      "dialogue": [
+        "I finished university many years ago, but I still keep learning.",
+        "Higher education gives students more career choices.",
+        "A scholarship can help poor students study abroad.",
+        "Good teachers develop critical thinking, not just memory.",
+        "Since last year, I have used more technology in class.",
+        "My students have become more confident in group work.",
+        "Education should prepare young people for real life.",
+        "In the future, learning will continue throughout our careers."
+      ],
+      "speakingQuestions": [
+        "Part 1: What subject did you enjoy at school?",
+        "Part 2: Describe a teacher who helped you.",
+        "Part 3: How will education change in the future?"
+      ],
+      "vocabulary": [
+        "higher education",
+        "scholarship",
+        "critical thinking",
+        "career choices",
+        "study abroad"
+      ]
+    },
+    {
+      "id": "ielts-week-21",
+      "week": 21,
+      "stage": "Giai đoạn 3: Band 4.0 → 5.0 — Tiến tới đề thật",
+      "title": "Nghề nghiệp thời AI",
+      "topic": "Education and employment",
+      "listeningFocus": "Part 3-4: việc làm và tự động hóa",
+      "speakingFocus": "Part 3 trừu tượng đơn giản",
+      "grammar": "second conditional nhập môn",
+      "pronunciation": "âm /dʒ/ và /ʒ/",
+      "dialogue": [
+        "Automation is changing the job market quickly.",
+        "If robots did all simple tasks, people would need new skills.",
+        "Creative thinking is difficult for machines to copy.",
+        "Working from home became common after the pandemic.",
+        "Employees must adapt to change throughout their careers.",
+        "Schools should teach communication as well as knowledge.",
+        "I would learn programming if I had more time.",
+        "The future of work will reward flexible people."
+      ],
+      "speakingQuestions": [
+        "Part 1: What job do children want today?",
+        "Part 2: Describe a skill important for future jobs.",
+        "Part 3: Will robots replace teachers?"
+      ],
+      "vocabulary": [
+        "automation",
+        "creative skills",
+        "job market",
+        "work from home",
+        "adapt to change"
+      ]
+    },
+    {
+      "id": "ielts-week-22",
+      "week": 22,
+      "stage": "Giai đoạn 3: Band 4.0 → 5.0 — Tiến tới đề thật",
+      "title": "Giải trí và truyền thông số",
+      "topic": "Leisure / Fame and media",
+      "listeningFocus": "Part 3: matching ý kiến người nói",
+      "speakingFocus": "Part 3: thói quen giải trí",
+      "grammar": "phrasal verbs: give up, look forward to",
+      "pronunciation": "nối âm nhanh: going to, want to",
+      "dialogue": [
+        "Streaming services have changed how we watch films.",
+        "Young audiences often prefer short, fast videos.",
+        "I look forward to watching science programmes at weekends.",
+        "Some people give up reading because phones are easier.",
+        "Entertainment can relax us after stressful work.",
+        "However, we should not spend all day on screens.",
+        "Live music creates a stronger feeling than recordings.",
+        "Balance is the key to enjoying media wisely."
+      ],
+      "speakingQuestions": [
+        "Part 1: What do you watch in your free time?",
+        "Part 2: Describe a film you enjoyed.",
+        "Part 3: Is cinema still popular?"
+      ],
+      "vocabulary": [
+        "streaming",
+        "series",
+        "audience",
+        "entertainment",
+        "spend time on"
+      ]
+    },
+    {
+      "id": "ielts-week-23",
+      "week": 23,
+      "stage": "Giai đoạn 3: Band 4.0 → 5.0 — Tiến tới đề thật",
+      "title": "Quảng cáo và tiêu dùng",
+      "topic": "Consumerism",
+      "listeningFocus": "Part 4: bài giảng về marketing",
+      "speakingFocus": "Part 3: quảng cáo và xã hội",
+      "grammar": "academic vocabulary, nominalisation nhẹ",
+      "pronunciation": "pauses theo cụm ý",
+      "dialogue": [
+        "Advertising campaigns are designed to influence consumers.",
+        "A strong brand can make people trust a product.",
+        "Companies use social media to reach young buyers.",
+        "As a result, shopping decisions are often emotional.",
+        "Consumers need information to make wise choices.",
+        "Governments should control adverts aimed at children.",
+        "In my view, honest advertising benefits everyone.",
+        "Understanding marketing helps us spend money carefully."
+      ],
+      "speakingQuestions": [
+        "Part 1: Do advertisements affect you?",
+        "Part 2: Describe an advert you remember.",
+        "Part 3: Should advertising to children be banned?"
+      ],
+      "vocabulary": [
+        "brand",
+        "consumer",
+        "influence",
+        "advertising campaign",
+        "make a decision"
+      ]
+    },
+    {
+      "id": "ielts-week-24",
+      "week": 24,
+      "stage": "Giai đoạn 3: Band 4.0 → 5.0 — Tiến tới đề thật",
+      "title": "Thi thử Nghe - Nói",
+      "topic": "Mock test",
+      "listeningFocus": "Full Listening 4 parts bấm giờ",
+      "speakingFocus": "Full Speaking 3 parts 11-14 phút",
+      "grammar": "ôn toàn bộ",
+      "pronunciation": "rõ ràng, tốc độ vừa, nhấn ý",
+      "dialogue": [
+        "Today I will take a full mock test in listening and speaking.",
+        "First, I will listen carefully and write key words.",
+        "I will not panic if I miss one answer.",
+        "In speaking, I will answer with reasons and examples.",
+        "For part two, I will organise my ideas before speaking.",
+        "Clear pronunciation is more important than a perfect accent.",
+        "I have practised step by step for twenty-four weeks.",
+        "Now I feel more confident using English every day."
+      ],
+      "speakingQuestions": [
+        "Part 1: How has your English improved?",
+        "Part 2: Describe your English learning journey.",
+        "Part 3: What will you do to reach a higher band?"
+      ],
+      "vocabulary": [
+        "mock test",
+        "band score",
+        "fluency",
+        "pronunciation",
+        "confidence"
       ]
     }
   ]
