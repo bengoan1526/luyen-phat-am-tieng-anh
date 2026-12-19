@@ -111,6 +111,8 @@ export default function PronunciationApp() {
   const [scoring, setScoring] = useState(false)
   const [glossoConfigured, setGlossoConfigured] = useState(true)
   const [guideEnabled, setGuideEnabled] = useState(true)
+  const [autoMode, setAutoMode] = useState(false)
+  const [autoPhase, setAutoPhase] = useState('')
   const [guideText, setGuideText] = useState('')
   const [selectedWordIndex, setSelectedWordIndex] = useState<number | null>(null)
   const mediaRecorder = useRef<MediaRecorder | null>(null)
@@ -120,6 +122,12 @@ export default function PronunciationApp() {
   const transcript = useRef('')
   const activeAudio = useRef<HTMLAudioElement | null>(null)
   const ttsCache = useRef(new Map<string, Promise<Blob>>())
+  const autoRef = useRef(false)
+  const discardRef = useRef(false)
+  const vadRef = useRef<{ctx: AudioContext; timer: number} | null>(null)
+  const sentencesRef = useRef<Sentence[]>([])
+  const thresholdRef = useRef(80)
+  const guideEnabledRef = useRef(true)
   const selectedSentence = sentences[current]
   const averageScore = useMemo(() => {
     const scored = sentences.flatMap((sentence) => sentence.score ? [sentence.score.score] : [])
@@ -133,9 +141,10 @@ export default function PronunciationApp() {
     return [...counts.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5)
   }, [sentences])
 
-  useEffect(() => {
-    setRecognitionAvailable(Boolean(RecognitionConstructor()))
-  }, [])
+  useEffect(() => { setRecognitionAvailable(Boolean(RecognitionConstructor())) }, [])
+  useEffect(() => { sentencesRef.current = sentences }, [sentences])
+  useEffect(() => { thresholdRef.current = threshold }, [threshold])
+  useEffect(() => { guideEnabledRef.current = guideEnabled }, [guideEnabled])
 
   useEffect(() => {
     audioUrlRef.current = audioUrl
@@ -151,10 +160,12 @@ export default function PronunciationApp() {
   function beginPractice() {
     const parsed = splitSentences(draft)
     if (!parsed.length) { setNotice('Dán hoặc nhập một đoạn văn tiếng Anh trước nhé.'); return }
-    setSentences(parsed.map((text) => ({ text, score: null, history: [] })))
-    setCurrent(0)
-    setNotice('')
+    const list = parsed.map((text) => ({ text, score: null, history: [] }))
+    setSentences(list); sentencesRef.current = list
+    setCurrent(0); setNotice(''); setGuideText('')
     setAudioUrl((previous) => { if (previous) URL.revokeObjectURL(previous); return '' })
+    autoRef.current = true; setAutoMode(true)
+    void runAutoSentence(0, list)
   }
 
   function fetchTts(text: string, slow = false) {
@@ -185,9 +196,9 @@ export default function PronunciationApp() {
       setAudioUrl((previous) => { if (previous) URL.revokeObjectURL(previous); return url })
       const player = new Audio(url)
       activeAudio.current = player
-      await player.play()
       setKokoroState('ready')
       setEngine(`Kokoro · ${voice} · máy chủ`)
+      await new Promise<void>((resolve) => { player.onended = () => resolve(); player.onerror = () => resolve(); void player.play().catch(() => resolve()) })
     } catch {
       setKokoroState('error')
       const available = window.speechSynthesis?.getVoices() ?? []
@@ -198,17 +209,16 @@ export default function PronunciationApp() {
       utterance.lang = accent
       utterance.rate = slow ? 0.62 : 1
       if (chosen) utterance.voice = chosen
-      window.speechSynthesis.cancel()
-      window.speechSynthesis.speak(utterance)
       setEngine(`Giọng dự phòng · ${chosen?.name ?? (accent === 'en-US' ? 'English (US)' : 'English (UK)')}`)
       setNotice('Chưa cấu hình/không gọi được máy chủ Kokoro. Đang dùng giọng đọc dự phòng của trình duyệt.')
+      await new Promise<void>((resolve) => { utterance.onend = () => resolve(); utterance.onerror = () => resolve(); window.speechSynthesis.cancel(); window.speechSynthesis.speak(utterance) })
     }
   }
 
-  async function speakGuide(fullText: string, sampleText = selectedSentence?.text) {
+  async function speakGuide(fullText: string, sampleText = selectedSentence?.text, withSample = true) {
     const text = fullText.slice(0, 220)
     if (!text) return
-    const playSlowSample = () => { if (sampleText) void playExample(true, sampleText) }
+    const playSlowSample = async () => { if (withSample && sampleText) await playExample(true, sampleText) }
     try {
       const response = await fetch('/api/tts-vi', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text }) })
       if (!response.ok) throw new Error('Vietnamese TTS unavailable')
@@ -217,28 +227,61 @@ export default function PronunciationApp() {
       const url = URL.createObjectURL(audio)
       const player = new Audio(url)
       activeAudio.current = player
-      player.onended = () => { URL.revokeObjectURL(url); playSlowSample() }
-      await player.play()
-      return
+      await new Promise<void>((resolve) => { player.onended = () => { URL.revokeObjectURL(url); resolve() }; player.onerror = () => resolve(); void player.play().catch(() => resolve()) })
+      await playSlowSample(); return
     } catch {
       const voicesAvailable = window.speechSynthesis?.getVoices() ?? []
       const vietnameseVoice = voicesAvailable.find((item) => item.lang.toLowerCase().startsWith('vi'))
       if (!window.speechSynthesis || !vietnameseVoice) {
         setNotice('Không tìm thấy giọng tiếng Việt trên máy chủ hoặc trình duyệt. Hướng dẫn vẫn hiển thị bằng chữ.')
-        playSlowSample()
-        return
+        await playSlowSample(); return
       }
       const utterance = new SpeechSynthesisUtterance(text)
       utterance.lang = 'vi-VN'
       utterance.rate = 0.95
       utterance.voice = vietnameseVoice
-      utterance.onend = playSlowSample
-      window.speechSynthesis.cancel()
-      window.speechSynthesis.speak(utterance)
+      await new Promise<void>((resolve) => { utterance.onend = () => resolve(); utterance.onerror = () => resolve(); window.speechSynthesis.cancel(); window.speechSynthesis.speak(utterance) })
+      await playSlowSample()
     }
   }
 
-  async function startRecording() {
+  async function runAutoSentence(index: number, list = sentencesRef.current) {
+    if (!autoRef.current || !list[index]) return
+    setCurrent(index)
+    setAutoPhase('Đang đọc mẫu… mời nghe')
+    await playExample(false, list[index].text)
+    if (!autoRef.current) return
+    setAutoPhase('Mời bạn đọc lại câu này')
+    setNotice('Mời bạn đọc lại câu này. Đọc xong, im lặng khoảng 2 giây, app sẽ tự chấm.')
+    await startRecording(true)
+  }
+
+  function stopAuto() {
+    autoRef.current = false; setAutoMode(false); setAutoPhase('')
+    activeAudio.current?.pause(); window.speechSynthesis?.cancel()
+    if (vadRef.current) { window.clearInterval(vadRef.current.timer); void vadRef.current.ctx.close(); vadRef.current = null }
+    if (mediaRecorder.current && mediaRecorder.current.state !== 'inactive') { discardRef.current = true; speechRecognition.current?.stop(); mediaRecorder.current.stop(); mediaStream.current?.getTracks().forEach((t) => t.stop()); setRecording(false) }
+    setNotice('Đã dừng luồng tự động. Bạn vẫn dùng được nút nghe mẫu và ghi âm thủ công.')
+  }
+
+  function watchSilence(stream: MediaStream) {
+    try {
+      const ctx = new AudioContext(); const analyser = ctx.createAnalyser(); analyser.fftSize = 2048
+      ctx.createMediaStreamSource(stream).connect(analyser)
+      const data = new Uint8Array(analyser.fftSize); let spoken = false; let silentSince = 0; const started = Date.now()
+      const timer = window.setInterval(() => {
+        analyser.getByteTimeDomainData(data)
+        let sum = 0; for (const v of data) { const d = (v - 128) / 128; sum += d * d }
+        const rms = Math.sqrt(sum / data.length); const now = Date.now()
+        if (rms > 0.02) { spoken = true; silentSince = 0; setAutoPhase('Đang nghe bạn đọc…') }
+        else if (spoken) { if (!silentSince) silentSince = now; else if (now - silentSince >= 1800) { window.clearInterval(timer); void ctx.close(); vadRef.current = null; setAutoPhase('Đang chấm…'); void stopRecording() } }
+        else if (now - started > 20000) { window.clearInterval(timer); void ctx.close(); vadRef.current = null; setAutoPhase(''); setNotice('Chưa nghe thấy bạn đọc. Bấm ghi âm để thử lại.'); autoRef.current = false; setAutoMode(false); discardRef.current = true; void stopRecording() }
+      }, 120)
+      vadRef.current = { ctx, timer }
+    } catch { /* VAD unavailable: manual stop still works */ }
+  }
+
+  async function startRecording(auto = false) {
     setNotice('')
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') { setNotice('Trình duyệt này chưa hỗ trợ ghi âm. Hãy thử Chrome, Edge hoặc Safari mới nhất.'); return }
     try {
@@ -265,6 +308,7 @@ export default function PronunciationApp() {
       recorder.onstop = () => { void finishRecording(recorder.mimeType || 'audio/webm') }
       recorder.start()
       setRecording(true)
+      if (auto) watchSilence(stream)
     } catch (error) {
       const denied = error instanceof DOMException && (error.name === 'NotAllowedError' || error.name === 'PermissionDeniedError')
       setNotice(denied ? 'Bạn chưa cấp quyền micro. Hãy cho phép quyền micro trong trình duyệt rồi thử lại.' : 'Không thể mở micro. Kiểm tra thiết bị hoặc thử một trình duyệt khác nhé.')
@@ -280,7 +324,20 @@ export default function PronunciationApp() {
     mediaStream.current?.getTracks().forEach((track) => track.stop())
   }
 
+  async function afterScored(score: Score, guide: string) {
+    if (!autoRef.current) { if (guideEnabledRef.current) void speakGuide(guide, score.words.find((w) => w.status !== 'correct')?.expected ?? selectedSentence?.text); return }
+    setAutoPhase('Đang hướng dẫn sửa…')
+    if (guideEnabledRef.current) await speakGuide(guide, undefined, false)
+    if (!autoRef.current) return
+    const serious = score.words.some((w) => w.status === 'wrong') || (score.source === 'server' && (score.phonemes ?? []).some((x) => x.status === 'wrong'))
+    const passed = score.score >= thresholdRef.current && !serious
+    if (passed && current < sentencesRef.current.length - 1) { setNotice('Đạt rồi! Qua câu tiếp theo.'); await runAutoSentence(current + 1) }
+    else if (passed) { autoRef.current = false; setAutoMode(false); setAutoPhase(''); setNotice('Hoàn thành đoạn văn. Làm tốt lắm!') }
+    else { setAutoPhase('Chưa đạt, mời đọc lại'); setNotice('Chưa đạt ngưỡng. Mời bạn đọc lại câu này.'); await startRecording(true) }
+  }
+
   async function finishRecording(mimeType: string) {
+    if (discardRef.current) { discardRef.current = false; return }
     const blob = new Blob(chunks.current, { type: mimeType })
     if (audioUrl) URL.revokeObjectURL(audioUrl)
     setAudioUrl(URL.createObjectURL(blob))
@@ -302,7 +359,7 @@ export default function PronunciationApp() {
         setGuideText(guide)
         setSelectedWordIndex(null)
         setNotice('Đã chấm bằng máy chủ phát âm.')
-        if (guideEnabled) void speakGuide(guide, score.words.find((item) => item.status !== 'correct')?.expected ?? selectedSentence.text)
+        void afterScored(score, guide)
         return
       }
       if (response.status === 503) setGlossoConfigured(false)
@@ -317,7 +374,7 @@ export default function PronunciationApp() {
       setGuideText(guide)
       setSelectedWordIndex(null)
       setNotice('Máy chủ chưa cấu hình/không gọi được. Chấm dự phòng mức từ (chưa chấm từng âm).')
-      if (guideEnabled) void speakGuide(guide, result.words.find((item) => item.status !== 'correct')?.expected ?? selectedSentence.text)
+      void afterScored(result, guide)
     } else if (!recognitionAvailable || !RecognitionConstructor()) {
       setNotice('Chưa cấu hình/không gọi được máy chủ chấm. Trình duyệt không hỗ trợ nhận dạng giọng nói nên không thể chấm; bạn vẫn có thể nghe lại bản ghi.')
     } else {
@@ -380,7 +437,7 @@ export default function PronunciationApp() {
                 <div className="example-actions"><button className="soft-button" type="button" onClick={() => void playExample()}><Play size={17} fill="currentColor" /> Nghe mẫu</button><button className="soft-button" type="button" onClick={() => void playExample(true)}><Pause size={17} /> Nghe chậm</button><div className="voice-picker-wrap"><button className="voice-picker" type="button" aria-expanded={voiceMenuOpen} onClick={() => setVoiceMenuOpen((open) => !open)}><WandSparkles size={15} /> Giọng đọc <ChevronRight className={voiceMenuOpen ? 'rotate-chevron' : ''} size={14} /></button>{voiceMenuOpen && <div className="voice-menu" role="listbox" aria-label="Chọn giọng đọc">{voices.map((item) => <button type="button" key={item.voice} role="option" aria-selected={voice === item.voice} onClick={() => { setVoice(item.voice); setAccent(item.accent); setVoiceMenuOpen(false); setEngine('Máy chủ Kokoro chưa kết nối') }}>{item.label}{voice === item.voice && <Check size={14} />}</button>)}</div>}</div></div>
               </div>
 
-              <div className="record-area"><div className="record-caption"><strong>Đến lượt bạn</strong><span>Đọc rõ ràng theo nhịp của riêng bạn</span></div><div className="record-buttons">{recording ? <button className="record-button recording" type="button" onClick={() => void stopRecording()}><span className="record-dot" /> Dừng &amp; chấm</button> : <button className="record-button" type="button" onClick={() => void startRecording()}><Mic size={18} /> Ghi âm</button>}{audioUrl && <button className="playback-button" type="button" onClick={() => { const player = new Audio(audioUrl); activeAudio.current = player; void player.play() }}><Headphones size={17} /> Nghe bản ghi</button>}</div>
+              {autoMode && <div className="notice" role="status">{autoPhase || 'Luồng tự động đang chạy'} <button className="text-button" type="button" onClick={stopAuto}>Dừng luồng tự động</button></div>}<div className="record-area"><div className="record-caption"><strong>Đến lượt bạn</strong><span>Đọc rõ ràng theo nhịp của riêng bạn</span></div><div className="record-buttons">{recording ? <button className="record-button recording" type="button" onClick={() => void stopRecording()}><span className="record-dot" /> Dừng &amp; chấm</button> : <button className="record-button" type="button" onClick={() => void startRecording()}><Mic size={18} /> Ghi âm</button>}{audioUrl && <button className="playback-button" type="button" onClick={() => { const player = new Audio(audioUrl); activeAudio.current = player; void player.play() }}><Headphones size={17} /> Nghe bản ghi</button>}</div>
                 {!recognitionAvailable && <div className="small-note"><CircleHelp size={14} /> Trình duyệt chưa hỗ trợ nhận dạng giọng nói. Máy chủ vẫn có thể chấm nếu được cấu hình.</div>}
               </div>
               {notice && <div className={`notice ${notice.includes('Đã chấm') ? 'notice-success' : ''}`} role="status">{notice}</div>}
