@@ -65,7 +65,7 @@ function fallbackWordHint(word: string) {
 }
 
 function buildGuide(score: Score, sentenceNumber: number, total: number, threshold: number) {
-  const errors = score.words.filter((item) => item.status !== 'correct')
+  const errors = score.words.filter((item) => item.status !== 'correct').slice(0, 2)
   const words = errors.length ? errors.map((item) => {
     if (score.source === 'fallback') return `Từ ${item.expected}${item.heard === '—' ? ' bị thiếu' : ` nhận dạng thành ${item.heard}`}. ${fallbackWordHint(item.expected)}`
     const phonemes = (score.phonemes ?? []).filter((sound) => sound.word?.toLowerCase() === item.expected.toLowerCase())
@@ -119,6 +119,7 @@ export default function PronunciationApp() {
   const speechRecognition = useRef<Recognition | null>(null)
   const transcript = useRef('')
   const activeAudio = useRef<HTMLAudioElement | null>(null)
+  const ttsCache = useRef(new Map<string, Promise<Blob>>())
   const selectedSentence = sentences[current]
   const averageScore = useMemo(() => {
     const scored = sentences.flatMap((sentence) => sentence.score ? [sentence.score.score] : [])
@@ -156,19 +157,32 @@ export default function PronunciationApp() {
     setAudioUrl((previous) => { if (previous) URL.revokeObjectURL(previous); return '' })
   }
 
+  function fetchTts(text: string, slow = false) {
+    const key = `${voice}|${slow ? 0.65 : 1}|${text}`
+    let pending = ttsCache.current.get(key)
+    if (!pending) {
+      pending = fetch('/api/tts', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ text, voice, speed: slow ? 0.65 : 1 }) })
+        .then(async (response) => { if (!response.ok) throw new Error('TTS'); const blob = await response.blob(); if (!blob.size) throw new Error('TTS'); return blob })
+      ttsCache.current.set(key, pending)
+      pending.catch(() => ttsCache.current.delete(key))
+    }
+    return pending
+  }
+
+  useEffect(() => {
+    const next = sentences[current + 1]?.text
+    if (selectedSentence?.text) void fetchTts(selectedSentence.text).catch(() => {})
+    if (next) void fetchTts(next).catch(() => {})
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [current, sentences.length, voice])
+
   async function playExample(slow = false, text = selectedSentence?.text) {
     if (!text) return
     setNotice('')
     setKokoroState('loading')
     setEngine('Đang yêu cầu giọng đọc từ máy chủ…')
     try {
-      const response = await fetch('/api/tts', {
-        method: 'POST', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ text, voice, speed: slow ? 0.65 : 1 }),
-      })
-      if (!response.ok) throw new Error('TTS server unavailable')
-      const blob = await response.blob()
-      if (!blob.size) throw new Error('Empty audio')
+      const blob = await fetchTts(text, slow)
       const url = URL.createObjectURL(blob)
       setAudioUrl((previous) => { if (previous) URL.revokeObjectURL(previous); return url })
       const player = new Audio(url)
