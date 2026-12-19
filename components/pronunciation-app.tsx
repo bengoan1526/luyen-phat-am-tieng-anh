@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from 'react'
 import { AudioLines, BookOpen, Check, ChevronLeft, ChevronRight, CircleHelp, Headphones, Mic, Pause, Play, RotateCcw, Settings2, Sparkles, Volume2, WandSparkles } from 'lucide-react'
+import ieltsData from '@/lib/ielts-lessons.json'
 
 type Accent = 'en-US' | 'en-GB'
 type WordResult = { expected: string; heard: string; status: 'correct' | 'near' | 'wrong'; word?: string }
@@ -94,6 +95,8 @@ function levenshtein(a: string, b: string) {
 
 export default function PronunciationApp() {
   const [draft, setDraft] = useState(sampleParagraph)
+  const [selectedLessonId, setSelectedLessonId] = useState('')
+  const selectedLesson = ieltsData.lessons.find((lesson) => lesson.id === selectedLessonId)
   const [sentences, setSentences] = useState<Sentence[]>([])
   const [current, setCurrent] = useState(0)
   const [accent, setAccent] = useState<Accent>('en-US')
@@ -156,6 +159,17 @@ export default function PronunciationApp() {
     window.speechSynthesis?.cancel()
     if (audioUrlRef.current) URL.revokeObjectURL(audioUrlRef.current)
   }, [])
+
+  function chooseLesson(id: string) {
+    const lesson = ieltsData.lessons.find((item) => item.id === id)
+    setSelectedLessonId(id)
+    if (!lesson) return
+    if (autoRef.current) stopAuto()
+    setDraft(lesson.dialogue.join(' '))
+    setSentences([]); sentencesRef.current = []
+    setCurrent(0); setGuideText(''); setSelectedWordIndex(null)
+    setNotice(`Đã nạp Tuần ${lesson.week}: ${lesson.title}. Bấm Bắt đầu luyện để nghe và nói theo từng câu.`)
+  }
 
   function beginPractice() {
     const parsed = splitSentences(draft)
@@ -425,6 +439,20 @@ export default function PronunciationApp() {
         <div className="main-column">
           <section className="panel input-panel">
             <div className="panel-heading"><div><div className="section-kicker">BƯỚC 1 · CHUẨN BỊ</div><h2>Đoạn văn của bạn</h2></div><button className="text-button" type="button" onClick={() => setDraft(sampleParagraph)}><RotateCcw size={15} /> Dùng đoạn mẫu</button></div>
+            <div className="ielts-lessons">
+              <div className="section-kicker">IELTS NGHE – NÓI · LỘ TRÌNH 12 TUẦN</div>
+              <label htmlFor="ielts-lesson">Chọn bài theo tuần / chủ đề</label>
+              <select id="ielts-lesson" value={selectedLessonId} onChange={(event) => chooseLesson(event.target.value)}>
+                <option value="">— Tự dán đoạn văn —</option>
+                {ieltsData.lessons.map((lesson) => <option key={lesson.id} value={lesson.id}>Tuần {lesson.week}: {lesson.title} · {lesson.topic}</option>)}
+              </select>
+              {selectedLesson && <div className="ielts-detail">
+                <strong>Tuần {selectedLesson.week} · {selectedLesson.title}</strong>
+                <span>{selectedLesson.topic} · {selectedLesson.dialogue.length} câu hội thoại</span>
+                <div><b>Câu hỏi Speaking</b><ul>{selectedLesson.speakingQuestions.map((q) => <li key={q}>{q}</li>)}</ul></div>
+                <div><b>Từ vựng</b><p>{selectedLesson.vocabulary.join(' · ')}</p></div>
+              </div>}
+            </div>
             <label className="sr-only" htmlFor="practice-text">Đoạn văn tiếng Anh để luyện tập</label><textarea id="practice-text" value={draft} onChange={(event) => setDraft(event.target.value)} placeholder="Dán đoạn văn tiếng Anh vào đây…" rows={5} />
             <div className="input-footer"><span><BookOpen size={15} /> Câu được tách tự động theo dấu chấm và xuống dòng</span><button className="primary-button" type="button" onClick={beginPractice}>Bắt đầu luyện <ChevronRight size={17} /></button></div>
           </section>
