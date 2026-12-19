@@ -440,7 +440,7 @@ export default function PronunciationApp() {
           <section className="panel input-panel">
             <div className="panel-heading"><div><div className="section-kicker">BƯỚC 1 · CHUẨN BỊ</div><h2>Đoạn văn của bạn</h2></div><button className="text-button" type="button" onClick={() => setDraft(sampleParagraph)}><RotateCcw size={15} /> Dùng đoạn mẫu</button></div>
             <div className="ielts-lessons">
-              <div className="section-kicker">IELTS NGHE – NÓI · LỘ TRÌNH 12 TUẦN</div>
+              <div className="section-kicker">IELTS NGHE – NÓI · LỘ TRÌNH 24 TUẦN</div>
               <label htmlFor="ielts-lesson">Chọn bài theo tuần / chủ đề</label>
               <select id="ielts-lesson" value={selectedLessonId} onChange={(event) => chooseLesson(event.target.value)}>
                 <option value="">— Tự dán đoạn văn —</option>
