@@ -1,0 +1,352 @@
+{
+  "lessons": [
+    {
+      "id": "ielts-week-01",
+      "week": 1,
+      "title": "Giới thiệu bản thân và quê quán",
+      "topic": "Hometown and daily life",
+      "dialogue": [
+        "Hello, my name is Lan, and I come from a small town in the south of Vietnam.",
+        "I work as a biology teacher at a local high school.",
+        "My town is quiet, but it has become busier in recent years.",
+        "I usually get up at half past five and prepare lessons before school.",
+        "In the evening, I often walk along the river with my family.",
+        "What I like most about my hometown is the friendly atmosphere.",
+        "However, public transport is limited, so most people travel by motorbike.",
+        "I hope the town will have a better library for young people."
+      ],
+      "speakingQuestions": [
+        "Part 1: Where do you come from?",
+        "Part 1: What do you do for a living?",
+        "Part 2: Describe a place in your hometown that you enjoy visiting.",
+        "Part 3: How have small towns changed in your country?"
+      ],
+      "vocabulary": [
+        "come from",
+        "local high school",
+        "friendly atmosphere",
+        "public transport",
+        "in recent years"
+      ]
+    },
+    {
+      "id": "ielts-week-02",
+      "week": 2,
+      "title": "Gia đình và bạn bè",
+      "topic": "Family and friends",
+      "dialogue": [
+        "I live with my parents and my younger sister in a modest house.",
+        "My father used to work as a farmer, but he is retired now.",
+        "My mother is an excellent cook and she enjoys growing vegetables.",
+        "Although we are busy, we try to have dinner together every day.",
+        "My best friend lives in another city, so we mainly talk online.",
+        "We first met at university and have kept in touch since then.",
+        "Whenever I have a problem, she gives me practical advice.",
+        "I think strong family relationships make people feel secure."
+      ],
+      "speakingQuestions": [
+        "Part 1: Do you spend much time with your family?",
+        "Part 1: How often do you meet your friends?",
+        "Part 2: Describe a person who has influenced you.",
+        "Part 3: Is family life changing in modern society?"
+      ],
+      "vocabulary": [
+        "keep in touch",
+        "practical advice",
+        "strong relationships",
+        "feel secure",
+        "have dinner together"
+      ]
+    },
+    {
+      "id": "ielts-week-03",
+      "week": 3,
+      "title": "Học tập và công việc",
+      "topic": "Study and work",
+      "dialogue": [
+        "I am taking an English course because I want to improve my speaking skills.",
+        "The class meets twice a week, on Tuesday and Thursday evenings.",
+        "Our teacher gives us short listening tasks before every lesson.",
+        "At first, I found fast speech difficult to follow.",
+        "Now I take notes while listening and check the answers afterwards.",
+        "I also record my voice so that I can notice pronunciation mistakes.",
+        "My long-term goal is to use English confidently at work.",
+        "If I practise a little every day, I will make steady progress."
+      ],
+      "speakingQuestions": [
+        "Part 1: Are you working or studying at the moment?",
+        "Part 1: What skills do you want to improve?",
+        "Part 2: Describe a course you would like to take.",
+        "Part 3: How important is lifelong learning?"
+      ],
+      "vocabulary": [
+        "improve my skills",
+        "take notes",
+        "steady progress",
+        "long-term goal",
+        "make progress"
+      ]
+    },
+    {
+      "id": "ielts-week-04",
+      "week": 4,
+      "title": "Nhà ở và thành phố",
+      "topic": "Home and city life",
+      "dialogue": [
+        "I am looking for a small flat near the university.",
+        "The rent should be reasonable because I have a limited budget.",
+        "I would prefer a quiet area with good public transport.",
+        "There is a two-bedroom flat available on the third floor.",
+        "It has a bright kitchen and a small balcony facing the park.",
+        "The building is about ten minutes from the nearest bus stop.",
+        "Utilities are not included, but the heating system is quite efficient.",
+        "Could I visit the flat this Saturday morning?"
+      ],
+      "speakingQuestions": [
+        "Part 1: What kind of home do you live in?",
+        "Part 1: Which room do you spend most time in?",
+        "Part 2: Describe your ideal home.",
+        "Part 3: What problems do large cities face?"
+      ],
+      "vocabulary": [
+        "reasonable rent",
+        "limited budget",
+        "public transport",
+        "utilities included",
+        "facing the park"
+      ]
+    },
+    {
+      "id": "ielts-week-05",
+      "week": 5,
+      "title": "Du lịch và giao thông",
+      "topic": "Travel and transport",
+      "dialogue": [
+        "I would like to book a train ticket to the coast for next Friday.",
+        "The morning train leaves at seven fifteen and arrives before noon.",
+        "A return ticket is cheaper than two single tickets.",
+        "Please choose a window seat if one is available.",
+        "The journey takes about four hours, including one short stop.",
+        "I prefer travelling by train because it is comfortable and safe.",
+        "Last year, I visited a fishing village and tried fresh seafood.",
+        "That trip gave me a chance to relax and take many photographs."
+      ],
+      "speakingQuestions": [
+        "Part 1: How do you usually travel around your city?",
+        "Part 1: Do you prefer travelling alone or with others?",
+        "Part 2: Describe a journey you enjoyed.",
+        "Part 3: How will transport change in the future?"
+      ],
+      "vocabulary": [
+        "return ticket",
+        "window seat",
+        "travelling by train",
+        "take photographs",
+        "a chance to relax"
+      ]
+    },
+    {
+      "id": "ielts-week-06",
+      "week": 6,
+      "title": "Sức khỏe và thể thao",
+      "topic": "Health and sport",
+      "dialogue": [
+        "Regular exercise is important for both physical and mental health.",
+        "I try to walk for thirty minutes after dinner every day.",
+        "On weekends, I sometimes play badminton with my colleagues.",
+        "Before exercising, we should warm up to avoid injuries.",
+        "Drinking enough water is also essential, especially in hot weather.",
+        "Many people sit at a desk for too long during the working day.",
+        "Taking short breaks can reduce stress and improve concentration.",
+        "A balanced diet and enough sleep are just as important as exercise."
+      ],
+      "speakingQuestions": [
+        "Part 1: Do you enjoy sport?",
+        "Part 1: How do you keep healthy?",
+        "Part 2: Describe a healthy habit you have.",
+        "Part 3: Should governments encourage people to exercise?"
+      ],
+      "vocabulary": [
+        "regular exercise",
+        "mental health",
+        "warm up",
+        "balanced diet",
+        "improve concentration"
+      ]
+    },
+    {
+      "id": "ielts-week-07",
+      "week": 7,
+      "title": "Công nghệ",
+      "topic": "Technology",
+      "dialogue": [
+        "Technology has changed the way we learn and communicate.",
+        "With a smartphone, students can listen to English anywhere.",
+        "Online lessons are convenient, but they require self-discipline.",
+        "Some people spend too much time on social media.",
+        "As a result, they may sleep badly and lose concentration.",
+        "Artificial intelligence can give quick feedback on pronunciation.",
+        "However, learners should not depend on it completely.",
+        "Used wisely, technology can make education more accessible."
+      ],
+      "speakingQuestions": [
+        "Part 1: How often do you use the internet?",
+        "Part 1: What device do you use most?",
+        "Part 2: Describe a useful piece of technology.",
+        "Part 3: Will teachers be replaced by technology?"
+      ],
+      "vocabulary": [
+        "social media",
+        "self-discipline",
+        "quick feedback",
+        "depend on",
+        "more accessible"
+      ]
+    },
+    {
+      "id": "ielts-week-08",
+      "week": 8,
+      "title": "Môi trường",
+      "topic": "Environment",
+      "dialogue": [
+        "Protecting the environment is a responsibility we all share.",
+        "Plastic waste is a serious problem in many rivers and oceans.",
+        "People should separate rubbish and recycle whenever possible.",
+        "Planting trees can provide shade and improve air quality.",
+        "In my area, farmers are affected by longer dry seasons.",
+        "Using less water and electricity saves money as well.",
+        "Schools can teach children to respect nature from an early age.",
+        "Small daily actions can lead to significant change over time."
+      ],
+      "speakingQuestions": [
+        "Part 1: Do you recycle anything at home?",
+        "Part 1: Is there much green space near your home?",
+        "Part 2: Describe an environmental problem in your area.",
+        "Part 3: Who should be responsible for protecting the environment?"
+      ],
+      "vocabulary": [
+        "plastic waste",
+        "air quality",
+        "dry season",
+        "respect nature",
+        "significant change"
+      ]
+    },
+    {
+      "id": "ielts-week-09",
+      "week": 9,
+      "title": "Ẩm thực và mua sắm",
+      "topic": "Food and shopping",
+      "dialogue": [
+        "Vietnamese food is famous for its fresh ingredients and balanced flavours.",
+        "My favourite dish is a bowl of hot noodle soup with herbs.",
+        "I usually buy vegetables at the local market early in the morning.",
+        "The prices there are lower than in large supermarkets.",
+        "When I cook at home, I can control the amount of salt and oil.",
+        "Eating out is convenient, but it can become expensive.",
+        "I prefer small family restaurants because the service is friendly.",
+        "Sharing a meal is a good way to strengthen relationships."
+      ],
+      "speakingQuestions": [
+        "Part 1: What food do you like most?",
+        "Part 1: Do you prefer markets or supermarkets?",
+        "Part 2: Describe a meal you enjoyed with others.",
+        "Part 3: How are eating habits changing?"
+      ],
+      "vocabulary": [
+        "fresh ingredients",
+        "balanced flavours",
+        "local market",
+        "eat out",
+        "strengthen relationships"
+      ]
+    },
+    {
+      "id": "ielts-week-10",
+      "week": 10,
+      "title": "Giải trí và truyền thông",
+      "topic": "Entertainment and media",
+      "dialogue": [
+        "In my free time, I enjoy listening to music and watching documentaries.",
+        "Documentaries help me learn about nature and different cultures.",
+        "I rarely go to the cinema because tickets have become expensive.",
+        "Instead, I watch films at home with my family on Sundays.",
+        "Reading is another hobby that improves my vocabulary.",
+        "A good story can change the way we see the world.",
+        "Young people today get most of their news from online videos.",
+        "Nevertheless, they should check whether the information is reliable."
+      ],
+      "speakingQuestions": [
+        "Part 1: What do you do in your free time?",
+        "Part 1: Do you prefer films or books?",
+        "Part 2: Describe a film or book you enjoyed.",
+        "Part 3: How has entertainment changed over time?"
+      ],
+      "vocabulary": [
+        "free time",
+        "different cultures",
+        "reliable information",
+        "improve vocabulary",
+        "online videos"
+      ]
+    },
+    {
+      "id": "ielts-week-11",
+      "week": 11,
+      "title": "Giáo dục",
+      "topic": "Education",
+      "dialogue": [
+        "Education plays a key role in reducing poverty.",
+        "A good teacher should explain clearly and encourage questions.",
+        "Students learn better when lessons are connected to real life.",
+        "Exams are useful, but they should not be the only measure of ability.",
+        "Practical skills are becoming more important in the job market.",
+        "Universities need to update their courses regularly.",
+        "Parents also influence children's attitudes towards learning.",
+        "Investing in education benefits the whole society in the long run."
+      ],
+      "speakingQuestions": [
+        "Part 1: What subject did you enjoy at school?",
+        "Part 1: Do you prefer studying alone or in a group?",
+        "Part 2: Describe a teacher who helped you.",
+        "Part 3: How should education prepare students for work?"
+      ],
+      "vocabulary": [
+        "key role",
+        "measure of ability",
+        "practical skills",
+        "job market",
+        "in the long run"
+      ]
+    },
+    {
+      "id": "ielts-week-12",
+      "week": 12,
+      "title": "Ôn tập và thi thử",
+      "topic": "Review and mock test",
+      "dialogue": [
+        "This week, I will take a full listening test under exam conditions.",
+        "I must listen carefully because each recording is played only once.",
+        "Before the audio starts, I will read the questions and predict answers.",
+        "During the test, I will watch for numbers, dates and spelling.",
+        "For speaking, I will answer naturally instead of memorising scripts.",
+        "In Part Two, I will organise my ideas and speak for two minutes.",
+        "In Part Three, I will give reasons and examples for my opinions.",
+        "Afterwards, I will review my mistakes and set goals for the next stage."
+      ],
+      "speakingQuestions": [
+        "Part 1: What are your plans for the future?",
+        "Part 2: Describe a goal you want to achieve.",
+        "Part 3: How can people stay motivated when learning a language?",
+        "Part 3: Is it better to learn alone or with a teacher?"
+      ],
+      "vocabulary": [
+        "exam conditions",
+        "predict answers",
+        "memorising scripts",
+        "organise my ideas",
+        "set goals"
+      ]
+    }
+  ]
+}
